@@ -105,15 +105,15 @@ export default defineValaxyConfig({
         {
           label: '--- 主域名 ---',
           lines: [
-            'daily.yybb.us',
-            'daily.20030327.xyz',
+            'boke.datatansuo.site',
+            'boke.datatansuo.site',
             // 也支持对象：{ text: '显示文字', url: 'https://example.com' }
           ],
         },
         {
           label: '--- 备用域名 ---',
           lines: [
-            '这里改没有用',
+            '无',
           ],
         },
       ],
@@ -161,8 +161,8 @@ export default defineValaxyConfig({
     
     
     hero: {
-      title: 'TANSUO',   //首页中间的文字
-      motto: '探索者',
+      title: '探索者',   //首页中间的文字
+      motto: 'tansuo',
       urls: [
       '/hero/tt3.png', 
       '/hero/hero-1.jpg',
