@@ -15,7 +15,7 @@ import { patchVercountNoPeer } from './plugins/patch-vercount-no-peer'
 import siteConfig from './site.config'
 import { mainNavItems, iconSafelist } from './shared/nav-icons'
 
-const themePrimary = '#DF9193'   //主题色
+const themePrimary = '#4A90D9'   //主题色
 
 /**
  * User Config
@@ -161,8 +161,8 @@ export default defineValaxyConfig({
     
     
     hero: {
-      title: 'AIOVTUE',   //首页中间的文字
-      motto: '雨是神的烟花',
+      title: 'TANSUO',   //首页中间的文字
+      motto: '探索者',
       urls: [
       '/hero/tt3.png', 
       '/hero/hero-1.jpg',
@@ -202,8 +202,8 @@ export default defineValaxyConfig({
   
     navbar: [...mainNavItems],
     navbarOptions: {
-      title: ['AIOVTUE-', '雪'],   //顶栏和侧边栏文字
-      subTitle: '雨是神的烟花',
+      title: ['探索者-', '求索'],   //顶栏和侧边栏文字
+      subTitle: '探索者',
       offset: 0,
       invert: ['home'],
       showMarker: false,
