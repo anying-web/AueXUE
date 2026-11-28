@@ -20,8 +20,8 @@ const showPassword = ref(false)
 const error = ref<string | null>(null)
 const submitting = ref(false)
 
-const siteTitle = 'AIOVTUE-雪'
-const siteSubtitle = '记录生活 · 分享热爱'
+const siteTitle = '探索者-九'
+const siteSubtitle = '探索未知，突破桎梏'
 
 async function loadRememberedCredentials() {
   const saved = await loadRememberedLogin()
