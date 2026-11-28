@@ -11,3 +11,6 @@ database_id = "124f1f0e-2bee-4ab2-8bf4-f34b9f8c567e"  # 数据库id改成自己�
 [[r2_buckets]]
 binding = "BUCKET"   # 这个不能动
 bucket_name = "aiovtue-blog"   # 名字不一样也要改，最好一样
+[vars]
+SITE_URL = "https://auexue.pages.dev"
+ADMIN_USERNAME = "admin"
