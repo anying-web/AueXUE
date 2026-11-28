@@ -3,17 +3,17 @@ import { defineSiteConfig } from 'valaxy'
 export default defineSiteConfig({
   url: 'https://your.site',
   lang: 'zh-CN',
-  title: 'AIOVTUE',
-  subtitle: '雪',
+  title: 'TANSUO',
+  subtitle: '探索者',
   author: {
-    name: 'AIOVTUE',
+    name: 'TANSUO',
     avatar: 'https://r2tc.20030327.xyz/file/博客/主题/1780655293662_avatar_me.jpg.PNG',   //站点头像
     status: {
       emoji: '🌸',
       message: '发呆ing...',
       },
   },
-  description: '雨是神的烟花',
+  description: '求索的道路',
 
   favicon: '/favicon.png',
 
@@ -38,7 +38,7 @@ export default defineSiteConfig({
     },
     {
       name: 'E-Mail',
-      link: 'mailto:x@yybb.us',
+      link: 'hwhtansuozhe@',
       icon: 'i-ri-mail-line',
       color: '#8E71C1',
     },
